@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tutoria</title>
+  <link rel="stylesheet" href="primeiro2.css">
+  <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+</head>
+<body>
+  <!-- Login -->
+  <div id="login" class="tela ativa">
+    <div class="form-container">
+      <img src="emoji.png" alt="emoji" class="emoji-login">
+      <h2>Login</h2>
+      <input id="loginEmail" type="email" placeholder="Email">
+      <input id="loginSenha" type="password" placeholder="Senha">
+      <button class="btn" id="btnEntrar">Entrar</button>
+      <p class="voltar" data-target="cadastro">Não tem conta? Cadastre-se</p>
+    </div>
+  </div>
+
+  <!-- Cadastro -->
+  <div id="cadastro" class="tela">
+    <div class="form-container">
+      <img src="emoji.png" alt="emoji" class="emoji-login">
+      <h2>Cadastro</h2>
+      <input id="cadNome" type="text" placeholder="Nome">
+      <input id="cadIdade" type="number" placeholder="Idade">
+      <input id="cadEmail" type="email" placeholder="Email">
+      <input id="cadSenha" type="password" placeholder="Senha">
+      <input id="cadConfSenha" type="password" placeholder="Confirmar Senha">
+      <div class="roles">
+        <button class="btn pequeno">Aluno</button>
+        <button class="btn pequeno">Professor</button>
+      </div>
+      <button class="btn" id="btnConfirmarCadastro">Confirmar</button>
+      <p class="voltar" data-target="login">Já tem conta? Voltar</p>
+    </div>
+  </div>
+
+  <!-- Menu principal -->
+  <div id="menu" class="tela">
+    <header>
+      <h1>Tutoria Menu</h1>
+    </header>
+    <div class="grid-menu">
+      <div class="opcao" data-nome="Aulas">
+        <i class="material-icons">menu_book</i>
+        <p>Aulas</p>
+      </div>
+      <div class="opcao" data-nome="Jogos">
+        <i class="material-icons">sports_esports</i>
+        <p>Jogos</p>
+      </div>
+      <div class="opcao" data-nome="Exercícios">
+        <i class="material-icons">assignment</i>
+        <p>Exercícios</p>
+      </div>
+      <div class="opcao" data-nome="Sobre">
+        <i class="material-icons">info</i>
+        <p>Sobre</p>
+      </div>
+    </div>
+  </div>
+
+  <script src="primeiro2.js"></script>
+</body>
+</html>
